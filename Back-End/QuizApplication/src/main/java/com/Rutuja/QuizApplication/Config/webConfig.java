@@ -1,4 +1,4 @@
-package com.Ganpat.QuizApplication.Config;
+package com.Rutuja.QuizApplication.Config;
 
 import org.springframework.context.annotation.Configuration;
 import org.springframework.web.servlet.config.annotation.CorsRegistry;

@@ -1,4 +1,4 @@
-package com.Ganpat.QuizApplication.Entity;
+package com.Rutuja.QuizApplication.Entity;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;

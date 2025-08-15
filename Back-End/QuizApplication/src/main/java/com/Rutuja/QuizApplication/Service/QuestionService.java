@@ -1,12 +1,12 @@
-package com.Ganpat.QuizApplication.Service;
+package com.Rutuja.QuizApplication.Service;
 
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
-import com.Ganpat.QuizApplication.Entity.Quizquestion;
-import com.Ganpat.QuizApplication.Repo.QuestionRepo;
+import com.Rutuja.QuizApplication.Entity.Quizquestion;
+import com.Rutuja.QuizApplication.Repo.QuestionRepo;
 
 @Service
 public class QuestionService {

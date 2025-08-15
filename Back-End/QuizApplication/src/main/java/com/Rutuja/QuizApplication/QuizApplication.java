@@ -1,4 +1,4 @@
-package com.Ganpat.QuizApplication;
+package com.Rutuja.QuizApplication;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

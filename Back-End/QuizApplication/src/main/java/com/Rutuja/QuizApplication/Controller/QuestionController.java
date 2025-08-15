@@ -1,4 +1,4 @@
-package com.Ganpat.QuizApplication.Controller;
+package com.Rutuja.QuizApplication.Controller;
 
 import java.util.List;
 
@@ -11,8 +11,8 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.Ganpat.QuizApplication.Entity.Quizquestion;
-import com.Ganpat.QuizApplication.Service.QuestionService;
+import com.Rutuja.QuizApplication.Entity.Quizquestion;
+import com.Rutuja.QuizApplication.Service.QuestionService;
 
 @CrossOrigin(origins = "http://localhost:3000") // Change frontend port if needed
 @RestController
